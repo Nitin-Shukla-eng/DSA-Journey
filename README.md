@@ -31,6 +31,7 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -41,6 +42,7 @@ This repo is my journey, how i code.
 | [0033-search-in-rotated-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
 | [2029-stone-game-ix](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2029-stone-game-ix) |
@@ -91,6 +93,7 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
 ## Sliding Window
