@@ -16,6 +16,7 @@ This repo is my journey, how i code.
 | [0013-roman-to-integer](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0509-fibonacci-number) |
@@ -32,6 +33,7 @@ This repo is my journey, how i code.
 | ------- |
 | [0061-rotate-list](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
@@ -46,6 +48,7 @@ This repo is my journey, how i code.
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
