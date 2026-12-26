@@ -40,6 +40,7 @@ This repo is my journey, how i code.
 | [0061-rotate-list](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0151-reverse-words-in-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0344-reverse-string) |
@@ -101,6 +102,7 @@ This repo is my journey, how i code.
 | [0008-string-to-integer-atoi](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
+| [0151-reverse-words-in-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0344-reverse-string) |
