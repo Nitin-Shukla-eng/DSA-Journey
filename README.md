@@ -31,6 +31,7 @@ This repo is my journey, how i code.
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
@@ -44,6 +45,7 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0066-plus-one) |
@@ -102,6 +104,7 @@ This repo is my journey, how i code.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
