@@ -46,6 +46,7 @@ This repo is my journey, how i code.
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
+| [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [2105-watering-plants-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -103,6 +104,7 @@ This repo is my journey, how i code.
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0344-reverse-string) |
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
+| [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Enumeration
 |  |
@@ -173,4 +175,8 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 <!---LeetCode Topics End-->
