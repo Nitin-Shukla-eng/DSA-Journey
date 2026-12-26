@@ -20,6 +20,6 @@ public:
         }
         long long ans=stoll(s);
         if(ans>INT_MAX) return -1;
-        return ans;
+        return (int)ans;
     }
 };
