@@ -54,6 +54,7 @@ This repo is my journey, how i code.
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 ## Array
 |  |
 | ------- |
@@ -111,6 +112,7 @@ This repo is my journey, how i code.
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [1754-largest-merge-of-two-strings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1754-largest-merge-of-two-strings) |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Enumeration
 |  |
