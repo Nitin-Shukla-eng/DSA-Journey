@@ -20,6 +20,7 @@ This repo is my journey, how i code.
 | [0263-ugly-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0509-fibonacci-number) |
+| [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [2029-stone-game-ix](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2029-stone-game-ix) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Recursion
@@ -41,6 +42,7 @@ This repo is my journey, how i code.
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
+| [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
 | [2105-watering-plants-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2105-watering-plants-ii) |
@@ -98,6 +100,7 @@ This repo is my journey, how i code.
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0171-excel-sheet-column-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
+| [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Enumeration
 |  |
