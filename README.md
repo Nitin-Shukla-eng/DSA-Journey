@@ -35,6 +35,7 @@ This repo is my journey, how i code.
 | [0015-3sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0088-merge-sorted-array) |
@@ -54,6 +55,7 @@ This repo is my journey, how i code.
 | [0015-3sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0066-plus-one) |
