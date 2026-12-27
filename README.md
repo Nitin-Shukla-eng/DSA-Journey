@@ -49,6 +49,7 @@ This repo is my journey, how i code.
 | [0443-string-compression](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0443-string-compression) |
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0680-valid-palindrome-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0696-count-binary-substrings) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
@@ -122,6 +123,7 @@ This repo is my journey, how i code.
 | [0443-string-compression](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0443-string-compression) |
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0680-valid-palindrome-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0696-count-binary-substrings) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1754-largest-merge-of-two-strings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1754-largest-merge-of-two-strings) |
@@ -171,6 +173,7 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0011-container-with-most-water) |
+| [0680-valid-palindrome-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0680-valid-palindrome-ii) |
 | [1754-largest-merge-of-two-strings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1754-largest-merge-of-two-strings) |
 | [2029-stone-game-ix](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2029-stone-game-ix) |
 | [2938-separate-black-and-white-balls](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2938-separate-black-and-white-balls) |
