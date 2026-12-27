@@ -9,7 +9,7 @@ public:
         }
         long long total=0;
         for(int j=0; j<26;j++){
-            int c=k[j].size();
+            int c=m[j].size();
             for(int r=0; r<c; r++){
                 total+=llabs((long long)(m[j][r]-k[j][r]));
             }
