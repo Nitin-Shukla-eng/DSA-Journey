@@ -48,6 +48,7 @@ This repo is my journey, how i code.
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1754-largest-merge-of-two-strings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1754-largest-merge-of-two-strings) |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [2105-watering-plants-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2105-watering-plants-ii) |
@@ -110,6 +111,7 @@ This repo is my journey, how i code.
 | [0344-reverse-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
 | [0556-next-greater-element-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0556-next-greater-element-iii) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1754-largest-merge-of-two-strings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1754-largest-merge-of-two-strings) |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
