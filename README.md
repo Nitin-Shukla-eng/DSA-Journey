@@ -90,6 +90,7 @@ This repo is my journey, how i code.
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Binary Search
 |  |
@@ -218,4 +219,5 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
