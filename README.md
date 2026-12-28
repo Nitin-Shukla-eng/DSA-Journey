@@ -81,6 +81,7 @@ This repo is my journey, how i code.
 | [0189-rotate-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
 | [1813-sentence-similarity-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1813-sentence-similarity-iii) |
@@ -209,4 +210,12 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
