@@ -133,6 +133,7 @@ This repo is my journey, how i code.
 | [1813-sentence-similarity-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1813-sentence-similarity-iii) |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2337-move-pieces-to-obtain-a-string) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2938-separate-black-and-white-balls](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2938-separate-black-and-white-balls) |
@@ -221,6 +222,7 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
