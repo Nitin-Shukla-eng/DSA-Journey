@@ -24,6 +24,7 @@ This repo is my journey, how i code.
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2029-stone-game-ix](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2029-stone-game-ix) |
+| [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Recursion
 |  |
@@ -102,6 +103,7 @@ This repo is my journey, how i code.
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
+| [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Binary Search
@@ -120,6 +122,7 @@ This repo is my journey, how i code.
 | [0509-fibonacci-number](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0509-fibonacci-number) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2420-find-all-good-indices](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2420-find-all-good-indices) |
+| [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 ## Memoization
 |  |
 | ------- |
@@ -181,6 +184,7 @@ This repo is my journey, how i code.
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 ## Sliding Window
 |  |
@@ -252,6 +256,7 @@ This repo is my journey, how i code.
 | [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
+| [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 ## Data Stream
 |  |
