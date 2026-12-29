@@ -92,6 +92,7 @@ This repo is my journey, how i code.
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1813-sentence-similarity-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1813-sentence-similarity-iii) |
+| [1854-maximum-population-year](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1854-maximum-population-year) |
 | [2029-stone-game-ix](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2029-stone-game-ix) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2105-watering-plants-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2105-watering-plants-ii) |
@@ -210,6 +211,7 @@ This repo is my journey, how i code.
 ## Counting
 |  |
 | ------- |
+| [1854-maximum-population-year](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1854-maximum-population-year) |
 | [2029-stone-game-ix](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2029-stone-game-ix) |
 ## Game Theory
 |  |
@@ -249,6 +251,7 @@ This repo is my journey, how i code.
 | [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1854-maximum-population-year](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1854-maximum-population-year) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2420-find-all-good-indices](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2420-find-all-good-indices) |
