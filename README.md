@@ -100,6 +100,7 @@ This repo is my journey, how i code.
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
+| [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Binary Search
 |  |
@@ -178,6 +179,7 @@ This repo is my journey, how i code.
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 ## Sliding Window
 |  |
 | ------- |
@@ -245,8 +247,13 @@ This repo is my journey, how i code.
 | [2483-minimum-penalty-for-a-shop](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
+| [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 ## Data Stream
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
 <!---LeetCode Topics End-->
