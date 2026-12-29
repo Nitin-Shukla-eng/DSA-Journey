@@ -85,6 +85,7 @@ This repo is my journey, how i code.
 | [0238-product-of-array-except-self](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
@@ -233,12 +234,14 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2100-find-good-days-to-rob-the-bank) |
@@ -256,4 +259,8 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
+## Matrix
+|  |
+| ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 <!---LeetCode Topics End-->
