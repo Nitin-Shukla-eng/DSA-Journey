@@ -98,6 +98,7 @@ This repo is my journey, how i code.
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2420-find-all-good-indices](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2420-find-all-good-indices) |
+| [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
@@ -248,6 +249,7 @@ This repo is my journey, how i code.
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2420-find-all-good-indices](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2420-find-all-good-indices) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
+| [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
@@ -263,4 +265,5 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
+| [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
 <!---LeetCode Topics End-->
