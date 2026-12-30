@@ -106,6 +106,7 @@ This repo is my journey, how i code.
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
+| [2848-points-that-intersect-with-cars](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2848-points-that-intersect-with-cars) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Binary Search
 |  |
@@ -170,6 +171,7 @@ This repo is my journey, how i code.
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2848-points-that-intersect-with-cars](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2848-points-that-intersect-with-cars) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Sorting
 |  |
@@ -261,6 +263,7 @@ This repo is my journey, how i code.
 | [2574-left-and-right-sum-differences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
+| [2848-points-that-intersect-with-cars](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2848-points-that-intersect-with-cars) |
 ## Data Stream
 |  |
 | ------- |
