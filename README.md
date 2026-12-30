@@ -89,6 +89,7 @@ This repo is my journey, how i code.
 | [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
+| [1094-car-pooling](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1094-car-pooling) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1813-sentence-similarity-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1813-sentence-similarity-iii) |
@@ -115,6 +116,7 @@ This repo is my journey, how i code.
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1094-car-pooling) |
 | [2105-watering-plants-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -186,6 +188,7 @@ This repo is my journey, how i code.
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0922-sort-array-by-parity-ii) |
+| [1094-car-pooling](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1094-car-pooling) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2681-power-of-heroes](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2731-movement-of-robots) |
@@ -251,6 +254,7 @@ This repo is my journey, how i code.
 | [0238-product-of-array-except-self](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
+| [1094-car-pooling](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1094-car-pooling) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1854-maximum-population-year](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1854-maximum-population-year) |
@@ -277,4 +281,8 @@ This repo is my journey, how i code.
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0304-range-sum-query-2d-immutable) |
 | [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
