@@ -115,6 +115,7 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0278-first-bad-version) |
 | [0731-my-calendar-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0731-my-calendar-ii) |
 ## Simulation
 |  |
@@ -300,4 +301,8 @@ This repo is my journey, how i code.
 |  |
 | ------- |
 | [0731-my-calendar-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0731-my-calendar-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
