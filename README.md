@@ -101,6 +101,7 @@ This repo is my journey, how i code.
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [2381-shifting-letters-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2381-shifting-letters-ii) |
 | [2420-find-all-good-indices](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2420-find-all-good-indices) |
 | [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -155,6 +156,7 @@ This repo is my journey, how i code.
 | [1813-sentence-similarity-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1813-sentence-similarity-iii) |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2337-move-pieces-to-obtain-a-string) |
+| [2381-shifting-letters-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2381-shifting-letters-ii) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
@@ -264,6 +266,7 @@ This repo is my journey, how i code.
 | [1854-maximum-population-year](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1854-maximum-population-year) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [2381-shifting-letters-ii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2381-shifting-letters-ii) |
 | [2420-find-all-good-indices](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2420-find-all-good-indices) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2536-increment-submatrices-by-one](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2536-increment-submatrices-by-one) |
