@@ -154,6 +154,7 @@ This repo is my journey, how i code.
 | [0696-count-binary-substrings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0696-count-binary-substrings) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1754-largest-merge-of-two-strings](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1754-largest-merge-of-two-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [1813-sentence-similarity-iii](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1813-sentence-similarity-iii) |
 | [2000-reverse-prefix-of-word](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2000-reverse-prefix-of-word) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2337-move-pieces-to-obtain-a-string) |
@@ -177,6 +178,7 @@ This repo is my journey, how i code.
 | [0049-group-anagrams](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2848-points-that-intersect-with-cars](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/2848-points-that-intersect-with-cars) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Nitin-Shukla-eng/DSA-Journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
